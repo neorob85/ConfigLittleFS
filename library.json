@@ -1,0 +1,17 @@
+{
+  "name": "ConfigLittleFS",
+  "version": "1.0.0",
+  "description": "Simple 'name=value ; comment' configuration stored as /config.ini on LittleFS. Supports ESP8266, ESP32 and LibreTiny (BK7231).",
+  "keywords": ["config", "ini", "littlefs", "settings", "esp8266", "esp32", "libretiny", "bk7231"],
+  "license": "MIT",
+  "frameworks": ["arduino"],
+  "platforms": ["espressif8266", "espressif32", "libretiny"],
+  "headers": "ConfigLittleFS.h",
+  "build": {
+    "srcFilter": ["+<*>", "-<vendor/>"],
+    "libArchive": false
+  },
+  "export": {
+    "exclude": ["extras"]
+  }
+}
